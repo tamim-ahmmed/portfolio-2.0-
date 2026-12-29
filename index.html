@@ -7,8 +7,7 @@
 <meta name="description" content="Virtual assistant for customer support, data entry and admin work.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f3f7f6;--card:#fff;--ink:#10302e;--soft:#4b6663;--band:#0f4c47;--on:#f3f7f6;--sun:#f2a93b;--line:#cfdedb}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1f1e;--card:#132d2b;--ink:#e8f2f0;--soft:#a7c2be;--band:#0f3d39;--line:#28504c}}
+:root{color-scheme:light;--bg:#fcfdff;--card:#fff;--ink:#1f2a3d;--soft:#5b677a;--band:#eaf2ff;--on:#1f2a3d;--sun:#2f6fdb;--line:#dce6f5}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:400 1.08rem/1.6 "Source Sans 3",system-ui,sans-serif}
@@ -22,9 +21,11 @@ nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0 2.5rem}
 nav a{text-decoration:none}nav a:first-child{margin-right:auto;font-weight:600}
 .hero,.cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));align-items:center}
 .photo{width:6rem;height:6rem;border-radius:50%;object-fit:cover;border:3px solid var(--sun);margin-bottom:1rem}
-.btn{display:inline-block;margin-top:1.5rem;padding:.7rem 1.4rem;background:var(--sun);color:#10302e;border-radius:.4rem;font-weight:600;text-decoration:none}
-.msg{padding:1rem 1.2rem;border-radius:1rem;margin:.75rem 0;background:#f3f7f6;color:#10302e}
-.msg.me{background:var(--sun);margin-left:2rem}
+.btn{display:inline-block;margin-top:1.5rem;padding:.7rem 1.4rem;background:var(--sun);color:#fff;border-radius:.4rem;font-weight:600;text-decoration:none}
+.msg{padding:1rem 1.2rem;border-radius:1rem;margin:.75rem 0;background:#fff;color:#1f2a3d;border:1px solid var(--line)}
+.msg.me{background:#d6e6ff}
+.row{display:flex;gap:.6rem;align-items:flex-end}.row .msg{flex:1}.row.mine{padding-left:2rem}
+.av{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;flex:none;margin-bottom:.75rem}
 section{padding:3rem 0 0}
 .cols{align-items:start}
 .cols div{border-top:4px solid var(--sun);padding-top:.75rem}
@@ -48,8 +49,8 @@ footer{margin-top:3.5rem;background:var(--band);color:var(--on);padding:2.5rem 0
     <a class="btn" href="#samples">See my work samples</a>
    </div>
    <div aria-label="Sample exchange">
-    <p class="msg">My order hasn't arrived yet. Where is it?</p>
-    <p class="msg me">I'm sorry your order is late. I've checked with the courier and it's now expected on Friday.</p>
+    <div class="row"><svg class="av" viewBox="0 0 40 40" role="img" aria-label="Customer"><circle cx="20" cy="20" r="20" fill="#c9d5ea"/><circle cx="20" cy="16" r="7" fill="#5b677a"/><path d="M7 34c2-13 24-13 26 0a20 20 0 0 1-26 0z" fill="#5b677a"/></svg><p class="msg">My order hasn't arrived yet. Where is it?</p></div>
+    <div class="row mine"><p class="msg me">I'm sorry your order is late. I've checked with the courier and it's now expected on Friday.</p><img class="av" src="tamim.jpg" alt="Tamim"></div>
    </div>
   </div>
  </div>
