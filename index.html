@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamim Ahmmed | Virtual Assistant</title>
+<meta name="description" content="Virtual assistant for customer support, data entry and admin work.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f7f6;--card:#fff;--ink:#10302e;--soft:#4b6663;--band:#0f4c47;--on:#f3f7f6;--sun:#f2a93b;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1f1e;--card:#132d2b;--ink:#e8f2f0;--soft:#a7c2be;--band:#0f3d39;--line:#28504c}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.08rem/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);margin-bottom:1rem}
+h2{font-size:1.9rem;margin-bottom:1.25rem}
+a{color:inherit}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+header{background:var(--band);color:var(--on);padding-bottom:3.5rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0 2.5rem}
+nav a{text-decoration:none}nav a:first-child{margin-right:auto;font-weight:600}
+.hero,.cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));align-items:center}
+.photo{width:6rem;height:6rem;border-radius:50%;object-fit:cover;border:3px solid var(--sun);margin-bottom:1rem}
+.btn{display:inline-block;margin-top:1.5rem;padding:.7rem 1.4rem;background:var(--sun);color:#10302e;border-radius:.4rem;font-weight:600;text-decoration:none}
+.msg{padding:1rem 1.2rem;border-radius:1rem;margin:.75rem 0;background:#f3f7f6;color:#10302e}
+.msg.me{background:var(--sun);margin-left:2rem}
+section{padding:3rem 0 0}
+.cols{align-items:start}
+.cols div{border-top:4px solid var(--sun);padding-top:.75rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:.6rem;margin-bottom:.75rem;padding:0 1.25rem}
+summary{cursor:pointer;padding:1rem 0;font-weight:600;font-size:1.2rem}
+details p{margin-bottom:.9rem}
+small{color:var(--soft)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+footer{margin-top:3.5rem;background:var(--band);color:var(--on);padding:2.5rem 0}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav><a href="#">Tamim Ahmmed</a><a href="#services">Services</a><a href="#samples">Work samples</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="hero">
+   <div>
+    <img class="photo" src="tamim.jpg" alt="Tamim Ahmmed">
+    <h1>Your customers get a clear, kind reply.</h1>
+    <p>I'm Tamim, a virtual assistant for customer support, data entry and everyday admin.</p>
+    <a class="btn" href="#samples">See my work samples</a>
+   </div>
+   <div aria-label="Sample exchange">
+    <p class="msg">My order hasn't arrived yet. Where is it?</p>
+    <p class="msg me">I'm sorry your order is late. I've checked with the courier and it's now expected on Friday.</p>
+   </div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="services">
+  <h2>How I can help</h2>
+  <div class="cols">
+   <div><h3>Customer support</h3><p>Email replies, live chat and common customer questions.</p></div>
+   <div><h3>Data entry</h3><p>Accurate input, organised information and basic documents.</p></div>
+   <div><h3>Admin support</h3><p>Everyday tasks, coordination and follow-ups.</p></div>
+  </div>
+ </section>
+ <section id="samples">
+  <h2>Work samples</h2>
+  <p><small>Sample projects for a fictional online store.</small></p>
+  <details>
+   <summary>Customer email replies</summary>
+   <h3>Late delivery</h3>
+   <p>Hi Sarah, I'm sorry your order is late. I've checked with the courier, and it's now expected on Friday. Here is your tracking link: [link]. If it doesn't arrive by then, just reply to this email and I'll arrange a replacement or refund.</p>
+   <h3>Refund request</h3>
+   <p>Hi David, I'm sorry the headphones didn't work out. I've started your refund. Please send the item back using the attached label. Once we receive it, the money should reach your account within 5 to 7 business days.</p>
+   <h3>Angry customer</h3>
+   <p>Hi Alex, I completely understand your frustration, and I'm sorry your item arrived broken. I can send a new one today or give you a full refund. Which would you prefer? A photo of the damage would also help us prevent this from happening again.</p>
+  </details>
+  <details>
+   <summary>Live chat conversation</summary>
+   <p><b>Agent:</b> Hi, thanks for contacting us! My name is Tamim. How can I help you today?</p>
+   <p><b>Customer:</b> I ordered a blue T-shirt, but I got a black one.</p>
+   <p><b>Agent:</b> I'm sorry about that mix-up. Could you share your order number, please?</p>
+   <p><b>Customer:</b> It's #4521.</p>
+   <p><b>Agent:</b> Thank you. Please give me a moment while I check.</p>
+   <p><b>Agent:</b> You're right, the wrong color was sent. I can send you the blue one, or refund your money. Which would you like?</p>
+   <p><b>Customer:</b> Send the blue one. Do I have to pay for shipping?</p>
+   <p><b>Agent:</b> No, there's no extra cost. I'll email you a free return label. The blue one should arrive in 3 to 5 business days.</p>
+   <p><b>Customer:</b> Okay, thanks.</p>
+   <p><b>Agent:</b> You're welcome! Is there anything else I can help with?</p>
+  </details>
+  <details>
+   <summary>FAQ page</summary>
+   <h3>How long does delivery take?</h3><p>Orders usually arrive within 3 to 5 business days.</p>
+   <h3>How can I track my order?</h3><p>We email you a tracking link as soon as your order ships.</p>
+   <h3>Can I change or cancel my order?</h3><p>Yes, as long as it hasn't shipped. Contact us soon with your order number.</p>
+   <h3>What is your return policy?</h3><p>You can return unused items within 14 days of delivery.</p>
+   <h3>When will I get my refund?</h3><p>Refunds take 5 to 7 business days after we receive the item.</p>
+   <h3>I received a wrong or damaged item.</h3><p>Send us your order number and a photo. We'll send a replacement or give a full refund at no extra cost.</p>
+   <h3>How can I contact support?</h3><p>Use live chat or email us. We reply to emails within 24 hours.</p>
+  </details>
+ </section>
+ <section id="about">
+  <h2>About me</h2>
+  <p>I'm a university student from Bangladesh with a passion for English communication, public speaking and helping people. My hours are flexible (Bangladesh time, GMT+6).</p>
+  <h2 style="margin-top:2rem">Skills and activities</h2>
+  <div class="cols">
+   <div><h3>Communication</h3><p>English and written communication, public speaking, customer handling.</p></div>
+   <div><h3>Work habits</h3><p>Problem solving, time management, adaptability, teamwork.</p></div>
+   <div><h3>Leadership</h3><p>Founder of <a href="https://tamim-ahmmed.github.io/rin-website/">Research &amp; Innovation Network (RIN)</a>, an early-stage youth initiative. Rotaract and Scouting.</p></div>
+  </div>
+ </section>
+</main>
+<footer id="contact">
+ <div class="wrap">
+  <h2>Need help with your inbox or customers?</h2>
+  <p>Email: <a href="mailto:t.ahmmed.work@gmail.com">t.ahmmed.work@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/tamim-ahmmed-mmcbd">LinkedIn profile</a></p>
+ </div>
+</footer>
+</body>
+</html>
